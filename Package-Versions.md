@@ -1,3 +1,4 @@
+```
 Cython==0.27.3
 numpy==1.14.0
 opencv-python==3.4.0.12
@@ -7,3 +8,4 @@ scikit-learn==0.19.1
 scipy==1.0.0
 tensorflow-gpu==1.4.1
 tensorflow-tensorboard==0.4.0
+```
